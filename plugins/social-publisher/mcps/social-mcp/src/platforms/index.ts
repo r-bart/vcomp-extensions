@@ -1,11 +1,13 @@
 import type { Platform } from './types.js';
 import { BlueskyPlatform } from './bluesky.js';
+import { XPlatform } from './x.js';
+import { LinkedInPlatform } from './linkedin.js';
 
 // Add new platforms here as they are implemented
 const ALL_PLATFORMS: Platform[] = [
   new BlueskyPlatform(),
-  // new XPlatform(),
-  // new LinkedInPlatform(),
+  new XPlatform(),
+  new LinkedInPlatform(),
   // new GitHubPlatform(),
 ];
 
