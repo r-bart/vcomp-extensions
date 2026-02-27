@@ -1,0 +1,9 @@
+{
+  "name": "vcomp-extensions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Community extensions for VComp — plugins, MCPs, and integrations",
+  "workspaces": [
+    "plugins/*/mcps/*"
+  ]
+}

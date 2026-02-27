@@ -1,0 +1,13 @@
+name: social-publisher
+version: 0.1.0
+description: Draft queue and scheduled publishing to social platforms
+depends:
+  - core
+provides:
+  skills: [publish]
+  mcps: [social]
+mcps:
+  social:
+    source: mcps/social-mcp/dist/server.js
+    env:
+      SOCIAL_DB_PATH: /workspace/group/social-publisher.db
